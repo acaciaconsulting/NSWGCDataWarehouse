@@ -1,0 +1,1 @@
+var json_NSWGCElectricalLighting_11 = {"type":"FeatureCollection","name":"NSWGCElectricalLighting_11","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[]}
